@@ -637,4 +637,5 @@ Après six mois : poursuite des vagues, mise en place complète de la gouvernanc
 - [21 — Gouvernance de la doctrine](21-gouvernance-de-la-doctrine.md) : rôles, dépôt de doctrine, processus d'évolution.
 - [22 — Mesure et amélioration continue](22-mesure-et-amelioration-continue.md) : indicateurs, tableau de bord, ROI.
 - [23 — Choisir son outillage](23-choisir-son-outillage.md) : grille de choix et matrice pondérée.
+- [24 — Méthodologies de référence](24-methodologies-de-reference.md) : méthodes publiques à adopter, combiner ou emprunter, et à quel niveau de maturité.
 - Modèles : [charte d'usage](modeles/modele-charte-usage-ia.md), [rétrospective du pilote](modeles/modele-retrospective-pilote.md), [registre de doctrine](modeles/modele-registre-doctrine.md), [fichier d'instructions du dépôt](modeles/modele-fichier-instructions-depot.md).

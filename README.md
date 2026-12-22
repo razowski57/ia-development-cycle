@@ -27,7 +27,7 @@
 | Vous êtes… | Lisez d'abord | Puis |
 |---|---|---|
 | **Direction / sponsor** | [01 — Vision et principes](01-vision-et-principes.md) | [20 — Feuille de route d'adoption](20-feuille-de-route-d-adoption.md), [22 — Mesure](22-mesure-et-amelioration-continue.md) |
-| **Responsable de la mise en place** | [20 — Feuille de route d'adoption](20-feuille-de-route-d-adoption.md) | [03 — Architecture de référence](03-architecture-de-reference.md), [21 — Gouvernance](21-gouvernance-de-la-doctrine.md), [15 — Mise en place technique](15-mise-en-place-technique.md), [23 — Choisir son outillage](23-choisir-son-outillage.md) |
+| **Responsable de la mise en place** | [20 — Feuille de route d'adoption](20-feuille-de-route-d-adoption.md) | [03 — Architecture de référence](03-architecture-de-reference.md), [21 — Gouvernance](21-gouvernance-de-la-doctrine.md), [15 — Mise en place technique](15-mise-en-place-technique.md), [23 — Choisir son outillage](23-choisir-son-outillage.md), [24 — Méthodologies de référence](24-methodologies-de-reference.md) |
 | **Architecte** | [09 — Revue de code assistée](09-revue-de-code-assistee.md) | [04 — Agents](04-catalogue-des-agents.md), [05 — Skills](05-catalogue-des-skills.md), [17 — Limites et anti-patterns](17-limites-risques-et-anti-patterns.md) |
 | **Développeur** | [06 — Cycle de vie d'un ticket](06-cycle-de-vie-d-un-ticket-avec-l-ia.md) | [07 — Guide pratique](07-guide-pratique-du-developpeur.md), [08 — Prompts](08-bibliotheque-de-prompts.md), [10 — TDD](10-tdd-et-implementation-par-tranches.md) |
 | **PO / BA** | [19 — Guide par rôle](19-guide-par-role.md) | [11 — Documentation produite](11-documentation-produite-avec-l-ia.md) |
@@ -83,6 +83,7 @@
 | 21 | [Gouvernance de la doctrine](21-gouvernance-de-la-doctrine.md) | Rôles, dépôt de doctrine, versioning, évaluations, processus d'évolution |
 | 22 | [Mesure et amélioration continue](22-mesure-et-amelioration-continue.md) | Indicateurs, tableau de bord, évaluations des agents, ROI, rituels |
 | 23 | [Choisir son outillage](23-choisir-son-outillage.md) | Grille de critères sans parti pris de fournisseur |
+| 24 | [Méthodologies de référence](24-methodologies-de-reference.md) | Situer le guide parmi les méthodologies publiques proches et les pratiques classiques ; ce qu'on peut leur emprunter |
 
 ### Apprendre
 

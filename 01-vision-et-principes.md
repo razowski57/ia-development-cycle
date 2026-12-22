@@ -567,3 +567,4 @@ Les principes P1 à P15 sont recommandés **tels quels**. Ce qui varie d'une ent
 - [14 — Sécurité, confidentialité et conformité](14-securite-confidentialite-et-conformite.md).
 - [17 — Limites, risques et anti-patterns](17-limites-risques-et-anti-patterns.md).
 - [20 — Feuille de route d'adoption](20-feuille-de-route-d-adoption.md), [21 — Gouvernance de la doctrine](21-gouvernance-de-la-doctrine.md), [22 — Mesure et amélioration continue](22-mesure-et-amelioration-continue.md).
+- [24 — Méthodologies de référence](24-methodologies-de-reference.md) : d'où viennent ces principes et quelles méthodes publiques s'en rapprochent.

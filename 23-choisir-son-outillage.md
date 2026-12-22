@@ -475,4 +475,5 @@ Décisions à prendre et à documenter dans une ADR :
 - [20 — Feuille de route d'adoption](20-feuille-de-route-d-adoption.md) : place du choix d'outillage dans la phase de cadrage.
 - [21 — Gouvernance de la doctrine](21-gouvernance-de-la-doctrine.md) : projections et épinglage.
 - [22 — Mesure et amélioration continue](22-mesure-et-amelioration-continue.md) : construire les jeux d'évaluation utilisés pour comparer les options.
+- [24 — Méthodologies de référence](24-methodologies-de-reference.md) : choisir une méthode avant de choisir un outil, et les combiner.
 - Modèles : [ADR](modeles/modele-adr.md), [charte d'usage](modeles/modele-charte-usage-ia.md).
