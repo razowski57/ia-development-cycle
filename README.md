@@ -24,6 +24,8 @@
 
 ## Par où commencer ?
 
+> **Pour démarrer tout de suite** : le [kit vague 1](kit-vague-1/README.md) contient une charte courte, un fichier d'instructions type pour un dépôt .NET, 4 agents et 2 skills prêts à copier.
+
 | Vous êtes… | Lisez d'abord | Puis |
 |---|---|---|
 | **Direction / sponsor** | [01 — Vision et principes](01-vision-et-principes.md) | [20 — Feuille de route d'adoption](20-feuille-de-route-d-adoption.md), [22 — Mesure](22-mesure-et-amelioration-continue.md) |
