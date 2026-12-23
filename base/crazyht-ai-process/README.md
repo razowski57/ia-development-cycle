@@ -20,7 +20,7 @@ Le dossier [skills/](skills/) est la copie brute de `payload/skills/`. Seul ce R
 
 ## 2. Ce que le paquet fait d'autre
 
-Le paquet contient aussi 21 agents (`payload/agents/`, noms proches du [catalogue des agents](../../04-catalogue-des-agents.md)), des configurations MCP (GitLab, Jira/Confluence, Kroki), un squelette de mémoire d'équipe et une CLI qui projette le tout vers Copilot, Claude Code et Codex. **Rien de cela n'est copié ici** : seuls les skills ont été demandés.
+Le paquet contient aussi 20 agents (`payload/agents/`, noms proches du [catalogue des agents](../../04-catalogue-des-agents.md)), des configurations MCP (GitLab, Jira/Confluence, Kroki), un squelette de mémoire d'équipe et une CLI qui projette le tout vers Copilot, Claude Code et Codex. **Rien de cela n'est copié ici** : seuls les skills ont été demandés.
 
 ## 3. Tri pour un contexte .NET legacy + API, Kafka, Azure DevOps / Jenkins
 
