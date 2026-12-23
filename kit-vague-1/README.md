@@ -94,11 +94,15 @@ Dans tous les cas, gardez la **confirmation avant chaque commande** activée pou
   - ressenti de l'équipe, toutes les deux semaines.
 - **Fin** : rétrospective ([modèle](../modeles/modele-retrospective-pilote.md)) qui décide d'arrêter, d'ajuster ou de passer à la vague 2.
 
-## 5. La suite (vague 2)
+## 5. Base de départ pour d'autres skills
+
+Le dossier [base/crazyht-ai-process/](../base/crazyht-ai-process/README.md) contient 42 skills publiés sous licence Apache-2.0, avec un tri « reprendre / adapter / hors contexte » pour une stack .NET legacy + API. On y puise pour écrire les skills de la vague 2, en copiant le skill adapté dans `kit-vague-1/skills/`.
+
+## 6. La suite (vague 2)
 
 Revue formelle (`review-coordinator`, relecteurs back, tests, sécurité), `review-fix`, et un skill de conventions par stack (API .NET, Kafka, OpenTelemetry). Voir [04 — Catalogue des agents](../04-catalogue-des-agents.md), partie 14.
 
-## 6. Adapter à votre contexte
+## 7. Adapter à votre contexte
 
 - **L'outil est imposé** : traduisez seulement l'en-tête des agents et le réglage des droits. Le corps des fichiers ne dépend d'aucun outil.
 - **Pas de délégation à des sous-agents** : `feature-implement` et `implementer` se jouent en deux sessions séparées. Collez le briefing de tranche dans une session neuve.
