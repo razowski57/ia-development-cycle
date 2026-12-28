@@ -1,0 +1,78 @@
+# Conception du Vertical Slice : {DOMAIN_NAME}
+
+## Objectif
+
+{Description du domaine métier et de sa responsabilité}
+
+## Entités
+
+| Entité | Type | Description |
+|--------|------|-------------|
+| {Entity} | Aggregate Root | {description} |
+| {RelatedEntity} | Entity | {description} |
+
+## StronglyTypedIds
+
+| Id | Type sous-jacent | Entité |
+|----|-----------------|--------|
+| {Entity}Id | Guid | {Entity} |
+
+## Commands (écritures)
+
+| Command | Handler | Description |
+|---------|---------|-------------|
+| Create{Entity}Command | Create{Entity}CommandHandler | {description} |
+
+## Queries (lectures)
+
+| Query | Handler | Description |
+|-------|---------|-------------|
+| Get{Entity}Query | Get{Entity}QueryHandler | {description} |
+| List{Entity}Query | List{Entity}QueryHandler | {description} |
+
+## Endpoints API
+
+| Méthode | Route | Command/Query | Description |
+|---------|-------|---------------|-------------|
+| POST | /{entities} | Create{Entity}Command | {description} |
+| GET | /{entities}/{id} | Get{Entity}Query | {description} |
+| GET | /{entities} | List{Entity}Query | {description} |
+
+## Relations entre entités
+
+{Diagramme ou description des relations}
+
+## Dépendances
+
+- **Commons utilisés** : {liste}
+- **Autres slices référencés** : {aucun / liste avec justification}
+
+## Structure des fichiers
+
+```
+{Domain}/
+├── {Domain}.Api/
+│   └── Endpoints/
+│       └── {Feature}/
+├── {Domain}.Applications/
+│   ├── Commands/{Feature}/
+│   ├── Queries/{Feature}/
+│   ├── Handlers/{Feature}/
+│   ├── Validators/{Feature}/
+│   ├── Repositories/
+│   └── Dtos/{Feature}/
+├── {Domain}.Domains/
+│   └── Entities/
+│       └── Ids/
+├── {Domain}.Infrastructure/
+│   ├── Data/
+│   │   ├── {Domain}DbContext.cs
+│   │   └── Configurations/
+│   ├── Repositories/
+│   └── Migrations/
+└── {Domain}.Migrator/
+```
+
+## Notes de conception
+
+{Décisions spécifiques, trade-offs, points d'attention}
