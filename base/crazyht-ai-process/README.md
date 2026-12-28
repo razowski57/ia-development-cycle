@@ -31,15 +31,6 @@ Le paquet contient aussi 20 agents (`payload/agents/`, noms proches du [catalogu
 | **Hors contexte pour l'instant** | `react-architecture`, `react-clean-code`, `react-testing`, `shared-react-review-checklist`, `shared-a11y-checklist`, `shared-perf-front-checklist`, `gitlab-ci`, `k8s-deploy`, `argocd`, `shared-observability-ops` | Pas de front React, de GitLab CI ni de Kubernetes dans le périmètre connu. À garder comme modèles de structure. |
 | **Outillage, avec précaution** | `doc-converter`, `excalidraw-diagram`, `skill-creator` | Contiennent des scripts Python. `doc-converter/scripts/ensure_pandoc.py` **télécharge un binaire pandoc depuis GitHub** : à faire valider par la sécurité ou à remplacer par un pandoc installé par l'IT. `excalidraw-diagram` charge des polices et des modules depuis des CDN. `skill-creator` sert à écrire et évaluer des skills, pas à travailler dans un dépôt d'équipe. |
 
-## 4. Lien avec le kit vague 1
+## 4. Modifications apportées aux fichiers copiés
 
-Le [kit vague 1](../../kit-vague-1/README.md) reste le point d'entrée. Ses deux skills recoupent cette base :
-
-| Kit | Base | Relation |
-|---|---|---|
-| `doctrine-commune` | règles dispersées dans `shared-review-protocol` et les agents du paquet | Le kit les regroupe en un seul skill court. |
-| `tdd-legacy-dotnet` | `shared-tdd` + `dotnet-testing` | Le kit ajoute ce que la base ne traite pas : tests de caractérisation, points de coupure, extraction hors de WinForms. `shared-tdd` peut être chargé en plus pour la loi d'airain et le cycle détaillé. |
-
-## 5. Modifications apportées aux fichiers copiés
-
-Aucune à ce jour. Quand un skill est adapté, le copier vers `kit-vague-1/skills/<nouveau-nom>/` plutôt que de le modifier ici, et noter la source dans son en-tête. Ce dossier reste ainsi une copie fidèle, facile à comparer avec une nouvelle version du paquet.
+Aucune à ce jour. Quand un skill est adapté, l'adapter dans le dépôt qui l'utilise plutôt que de le modifier ici, et noter la source dans son en-tête. Ce dossier reste ainsi une copie fidèle, facile à comparer avec une nouvelle version du paquet.
